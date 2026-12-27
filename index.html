@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Cash Lane</title>
-<meta name="claude:search" content="Cash Lane is a 3D highway stunt driving game. Players ride a starter motorcycle or drive a starter coupe, earn cash from near misses, wheelies and drifts, bank it, and buy upgrades in a garage.">
+<title>NitroMint Highway — Stunt Driving</title>
+<meta name="description" content="NitroMint Highway is a 3D highway stunt driving game. Ride motorcycles and drive coupes, earn cash from near misses, wheelies and drifts, then buy garage upgrades.">
+<meta name="claude:search" content="NitroMint Highway is a 3D highway stunt driving game. Players ride motorcycles and drive coupes, earn cash from near misses, wheelies and drifts, bank it, and buy upgrades in a garage.">
 <style>
 :root{color-scheme:dark;--ink:#f4fff8;--hot:#2fe6a0;--bg:#0f1b2d}
 html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font:bold 15px "Trebuchet MS",sans-serif;user-select:none}
@@ -15,7 +16,7 @@ button{font:inherit;color:var(--ink);background:#1d3352;border:2px solid #fff5;b
 #c{color:#ffe45c}#c.risk{color:#ff3b5c;animation:shk .12s linear infinite}#c.banked{color:#2fe6a0;font-size:46px}@keyframes shk{33%{transform:translateX(-5px)}66%{transform:translateX(5px)}}button:disabled{filter:grayscale(1)}
 </style></head><body>
 <div id="hud" hidden><div id="c"></div><div id="i"></div><div id="sp"></div><div id="pop"></div><div id="w"></div><button id="end" style="position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top,0px));background:#b3213f">End game</button></div>
-<div id="gar"><div id="info" style="position:static"></div><div id="cls" style="position:static"></div><div id="deal" style="position:static"></div><div id="up" style="position:static"></div><div id="col" style="position:static"></div><button id="play">Hit the road</button>
+<div id="gar"><h1 style="position:static;margin:4px;color:#2fe6a0">NitroMint Highway</h1><div id="info" style="position:static"></div><div id="cls" style="position:static"></div><div id="deal" style="position:static"></div><div id="up" style="position:static"></div><div id="col" style="position:static"></div><button id="play">Hit the road</button>
 <p>W/S throttle and brake, A/D steer, Space wheelie or drift (bike: S + Space for stoppie), Shift nitro, C camera, Esc garage.<br>Combo cash is pending: bank it at a checkpoint (every 1 km), by slowing under 40 mph in a green zone, or at the 5 km finish. Crashing or ending early loses it.</p></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
